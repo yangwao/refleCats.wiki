@@ -1,6 +1,9 @@
 # Irradiance
 The direct, diffuse, and reflected solar radiation that strikes a surface. Usually expressed in kilowatts per square meter. Irradiance multiplied by time equals insolation.
 
+### Global horizontal irradiance
+The total amount of shortwave radiation received from above by a horizontal surface. This value is of particular interest to photovoltaic installations and includes both Direct Normal Irradiance (DNI) and Diffuse Horizontal Irradiance (DIF).
+
 ### API
 * https://developer.nrel.gov/docs/solar/
 
