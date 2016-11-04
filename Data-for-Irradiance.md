@@ -14,6 +14,7 @@ The total amount of shortwave radiation received from above by a horizontal surf
 ### Tips for data sources
 * http://www.pvsyst.com/en/publications/meteo-data-sources
 * https://github.com/KimberlyMunoz/SolarDatasets/tree/gh-pages/_datasets
+* http://www.programmableweb.com/category/solar/api
 
 ### API
 * https://developer.nrel.gov/docs/solar/
