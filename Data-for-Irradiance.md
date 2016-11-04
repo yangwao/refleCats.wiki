@@ -17,6 +17,8 @@ The total amount of shortwave radiation received from above by a horizontal surf
 
 * http://opendata.stackexchange.com/questions/1064/api-for-sun-radiation-illuminance-data
 
+* https://github.com/KimberlyMunoz/SolarDatasets/tree/gh-pages/_datasets
+
 * http://en.openei.org/search/#q=irradiance
 
 ### SBUV/2
