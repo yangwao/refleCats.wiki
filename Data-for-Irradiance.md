@@ -10,6 +10,8 @@ The direct, diffuse, and reflected solar radiation that strikes a surface. Usual
 * NOAA offers data from 1991 to 2010 from 1500 ground stations in the US, with nominally hourly cadence
  * http://www.ncdc.noaa.gov/data-access/land-based-station-data/land-based-datasets/solar-radiation
 
+* http://solargis.com/products/maps-and-gis-data/free/overview/
+
 * http://opendata.stackexchange.com/questions/1064/api-for-sun-radiation-illuminance-data
 
 ### SBUV/2
