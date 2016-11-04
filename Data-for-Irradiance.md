@@ -11,6 +11,10 @@ The total amount of shortwave radiation received from above by a horizontal surf
 * http://atmosphere.copernicus.eu/catalogue#/product/urn:x-wmo:md:int.ecmwf::copernicus:cams:prod:an:surface-solar-irradiation:pid327
  * The CAMS Radiation service provides time series of Global, Direct, and Diffuse Irradiations on horizontal surface, and Direct Irradiation on normal plane (DNI) for the actual weather conditions as well as for clear-sky conditions. The geographical coverage is the field-of-view of the Meteosat satellite, roughly speaking Europe, Africa, Atlantic Ocean, Middle East (-66? to 66? in both latitudes and longitudes).
 
+### Tips for data sources
+* http://www.pvsyst.com/en/publications/meteo-data-sources
+* https://github.com/KimberlyMunoz/SolarDatasets/tree/gh-pages/_datasets
+
 ### API
 * https://developer.nrel.gov/docs/solar/
 
@@ -23,8 +27,6 @@ The total amount of shortwave radiation received from above by a horizontal surf
 * http://solargis.com/products/maps-and-gis-data/free/overview/
 
 * http://opendata.stackexchange.com/questions/1064/api-for-sun-radiation-illuminance-data
-
-* https://github.com/KimberlyMunoz/SolarDatasets/tree/gh-pages/_datasets
 
 * http://en.openei.org/search/#q=irradiance
 
