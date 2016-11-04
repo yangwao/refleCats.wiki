@@ -8,7 +8,7 @@
 ### API
 * https://developer.nrel.gov/docs/solar/
 
-* https://developer.nrel.gov/docs/solar/solar-resource-v1/
+* (US-only) https://developer.nrel.gov/docs/solar/solar-resource-v1/ 
  * This data provides monthly average and annual average daily total solar resource averaged over surface cells of 0.1 degrees in both latitude and longitude, or about 10 km in size. The values returned are kWh/m2/day (kilowatt hours per square meter per day).
 
 * http://opendata.stackexchange.com/questions/1064/api-for-sun-radiation-illuminance-data
