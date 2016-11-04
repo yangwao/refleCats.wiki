@@ -4,6 +4,13 @@ The direct, diffuse, and reflected solar radiation that strikes a surface. Usual
 ### Global horizontal irradiance
 The total amount of shortwave radiation received from above by a horizontal surface. This value is of particular interest to photovoltaic installations and includes both Direct Normal Irradiance (DNI) and Diffuse Horizontal Irradiance (DIF).
 
+### Data from Copernicus
+
+* http://atmosphere.copernicus.eu/catalogue#/product/urn:x-wmo:md:int.ecmwf::copernicus:cams:prod:an:surface-solar-irradiation:pid291
+ * The McClear Clear-Sky Irradiation service, available worldwide, delivers time series of irradiation that would be observed at a specific site under clear sky conditions, with a time step ranging from 1 min to 1 month. The Global, Direct and Diffuse Horizontal Irradiation, as well as the Beam Normal Irradiation are provided.
+* http://atmosphere.copernicus.eu/catalogue#/product/urn:x-wmo:md:int.ecmwf::copernicus:cams:prod:an:surface-solar-irradiation:pid327
+ * The CAMS Radiation service provides time series of Global, Direct, and Diffuse Irradiations on horizontal surface, and Direct Irradiation on normal plane (DNI) for the actual weather conditions as well as for clear-sky conditions. The geographical coverage is the field-of-view of the Meteosat satellite, roughly speaking Europe, Africa, Atlantic Ocean, Middle East (-66? to 66? in both latitudes and longitudes).
+
 ### API
 * https://developer.nrel.gov/docs/solar/
 
