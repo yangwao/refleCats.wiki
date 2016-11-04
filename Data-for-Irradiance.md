@@ -1,9 +1,5 @@
-### SBUV/2
-* The SBUV/2 measures solar irradiance and Earth radiance (backscattered solar energy) in the near ultraviolet spectrum (160 to 400 nm). 
-* https://wdc.dlr.de/sensors/sbuv/
-* https://en.wikipedia.org/wiki/SBUV/2
-* https://maps.nrel.gov/nsrdb-viewer/#/?aL=e8KZAu%255Bv%255D%3Dt%268VWYIh%255Bv%255D%3Dt%268VWYIh%255Bd%255D%3D1&bL=groad&cE=0&lR=0&mC=40.21244%2C-91.625976&zL=4
-
+# Irradiance
+The direct, diffuse, and reflected solar radiation that strikes a surface. Usually expressed in kilowatts per square meter. Irradiance multiplied by time equals insolation.
 
 ### API
 * https://developer.nrel.gov/docs/solar/
@@ -15,3 +11,9 @@
  * http://www.ncdc.noaa.gov/data-access/land-based-station-data/land-based-datasets/solar-radiation
 
 * http://opendata.stackexchange.com/questions/1064/api-for-sun-radiation-illuminance-data
+
+### SBUV/2
+* The SBUV/2 measures solar irradiance and Earth radiance (backscattered solar energy) in the near ultraviolet spectrum (160 to 400 nm). 
+* https://wdc.dlr.de/sensors/sbuv/
+* https://en.wikipedia.org/wiki/SBUV/2
+* https://maps.nrel.gov/nsrdb-viewer/#/?aL=e8KZAu%255Bv%255D%3Dt%268VWYIh%255Bv%255D%3Dt%268VWYIh%255Bd%255D%3D1&bL=groad&cE=0&lR=0&mC=40.21244%2C-91.625976&zL=4
