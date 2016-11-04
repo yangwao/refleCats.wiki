@@ -1,5 +1,9 @@
 http://vixra.org/pdf/1110.0035v1.pdf
 
+Different albedo concepts are defined: 1) the directional albedo or directional-hemispherical reflectance (also called black-sky albedo) is the integration of the bi-directional reflectance over the viewing hemisphere. It assumes all energy is coming from a direct radiation from the sun, it is computed for a specific time; 2) the hemispherical albedo or bi-hemispherical reflectance (also called white-sky albedo) is the integration of the directional albedo over the illumination hemisphere. It assumes a complete diffuse illumination.
+The Global Climate Observing System (GCOS) specified the **black-sky albedo** (directional albedo) as an Essential Climate Variable and the product is required for climate change purposes.
+
+```
 ALBEDO table:
 
 New asphalt, 0.04 - 0.05
@@ -66,4 +70,4 @@ black velvet - 0.01-0.03 [D]
 D - diffuse
 S - specular
 M - mixed
-
+```
